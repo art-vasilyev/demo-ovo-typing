@@ -1,0 +1,17 @@
+[project]
+name = "demo-ovo-typing"
+version = "0.1.0"
+description = "Demo project for stubs generation"
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = [
+    "oslo-versionedobjects>=3.4.0",
+]
+
+[dependency-groups]
+dev = [
+    "ruff>=0.12.11",
+]
+
+[tool.mypy]
+ignore_missing_imports = true
